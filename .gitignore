@@ -1,0 +1,23 @@
+# Logs
+logs
+*.log
+
+# Dependencies & build output
+node_modules
+dist
+dist-ssr
+*.local
+
+# TypeScript build info
+node_modules/.tmp
+
+# Editor / OS
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
